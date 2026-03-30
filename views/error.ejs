@@ -1,0 +1,18 @@
+<% layout("layouts/boilerplate") %>
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="alert alert-danger shadow rounded-4 border-0 text-center p-5" role="alert">
+        <div class="mb-3">
+          <i class="bi bi-exclamation-triangle-fill text-danger" style="font-size: 3rem;"></i>
+        </div>
+        <h4 class="alert-heading mb-2">Oops! Something went wrong</h4>
+        <p class="mb-3"><%= err.message %></p>
+        <a href="/listings" class="btn btn-dark">
+          <i class="bi bi-arrow-left me-1"></i>Back to Listings
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
